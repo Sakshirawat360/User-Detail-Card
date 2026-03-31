@@ -1,0 +1,35 @@
+#name{
+  font-size: 30px;
+}
+.card{
+    background-image: url("image/3771154_76824.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: fit-content;
+    padding: 3%;
+    margin-top: 4%;
+     box-shadow: 7px 7px rgb(60, 78, 84);
+     font-size: large;
+     color: white;
+     font-family: sans-serif;
+}
+#nxtbtn{
+    width: 70%;
+    padding: 4%;
+    background-color: lightcoral;
+     box-shadow: 2px 2px rgb(60, 78, 84);
+     border-style: none;
+     border-radius: 10px;
+     cursor: pointer;
+     font-size: 17px;
+}
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body{
+   background-image: url("image/finger-pressing-social-network-button-touch-screen.jpg");
+   background-size: cover;
+   background-repeat: no-repeat
+}
